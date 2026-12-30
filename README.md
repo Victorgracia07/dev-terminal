@@ -1,56 +1,49 @@
 # ⚡ DEV TERMINAL
 
-\<p align="center">
-&#x20; \<img src="LINK_DA_TUA_IMAGEM_DE_BANNER" width="100%" alt="Victor Gracia - Full-Stack Developer" />
-\</p>
+<h3 align="center">A PORTFOLIO EXPERIENCE BUILT FOR THE MODERN WEB</h3>
 
-\<h3 align="center">A PORTFOLIO EXPERIENCE BUILT FOR THE MODERN WEB\</h3>
+<p align="center">
+  A modern, interactive developer portfolio where technology meets creativity.
+</p>
 
-\<p align="center">   Building digital solutions. Creating meaningful experiences. \</p>
-
-\<p align="center">   \<a href="[https://dev-terminal-snowy.vercel.app/](https://dev-terminal-snowy.vercel.app/)">     \<img src="[https://img.shields.io/badge/EXPLORE_LIVE_PORTFOLIO-2563EB?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/EXPLORE_LIVE_PORTFOLIO-2563EB?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Live Portfolio" />   \</a> \</p>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black](https://img.shields.io/badge/React-61DAFB?style=flat-square\&logo=react\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS-1572B6?style=flat-square\&logo=css3\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-646CFF?style=flat-square\&logo=vite\&logoColor=white)" />
-\</p>
+<p align="center">
+  <a href="https://dev-terminal-snowy.vercel.app/">🌐 View Live Portfolio</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/Victorgracia07/dev-terminal">GitHub Repository</a>
+</p>
 
 ---
 
-## ✨ ABOUT THE PROJECT
+## ✨ About the Project
 
-DEV TERMINAL is an interactive personal portfolio created to showcase my professional profile, technical skills, projects and development journey.
+**DEV TERMINAL** is an interactive personal portfolio created to showcase my professional profile, technical skills, projects and development journey.
 
 Inspired by a command-line interface, this portfolio offers a different experience from traditional developer websites. Visitors can explore its content by typing commands and interacting with the terminal.
 
-## 🚀 LIVE DEMO
+## 🚀 Key Features
 
-\<p align="center">   \<a href="[https://dev-terminal-snowy.vercel.app/](https://dev-terminal-snowy.vercel.app/)">     \<img src="[https://img.shields.io/badge/OPEN_LIVE_WEBSITE-Visit_DEV_TERMINAL-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/OPEN_LIVE_WEBSITE-Visit_DEV_TERMINAL-0EA5E9?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Open Live Website" />   \</a> \</p>
+| Feature | Description |
+|:--|:--|
+| Interactive Terminal | Explore the portfolio using terminal commands. |
+| About Me | Discover my background and professional journey. |
+| Technical Skills | Explore my technologies and development skills. |
+| Projects | Discover my software development work. |
+| Contact | Find ways to connect with me. |
+| Responsive Design | Adapted to different screen sizes. |
+| Smooth Animations | Modern transitions and interactions. |
 
-## 💻 KEY FEATURES
+## 👨‍💻 About Me
 
-| Feature              | Description                                      |
-| :------------------- | :----------------------------------------------- |
-| Interactive Terminal | Explore the portfolio using terminal commands.   |
-| About Me             | Discover my background and professional journey. |
-| Technical Skills     | View my technologies and development skills.     |
-| Projects             | Explore my software development work.            |
-| Contact              | Find ways to connect with me.                    |
-| Responsive Interface | Designed for desktop and mobile devices.         |
-| Smooth Animations    | Enjoy modern transitions and interactions.       |
-| Modern Design        | Clean interface inspired by developer terminals. |
+<h3 align="center">VICTOR GRACIA</h3>
+<p align="center"><b>FULL-STACK DEVELOPER</b></p>
 
-## 👨‍💻 ABOUT ME
-
-\<h3 align="center">VICTOR GRACIA\</h3> \<h4 align="center">FULL-STACK DEVELOPER\</h4>
-
-\<p align="center">   Technology · Creativity · Continuous Growth \</p>
+<p align="center">
+  Building digital solutions. Creating meaningful experiences.
+</p>
 
 Hello! I'm **Victor Gracia**, a Computer Science Engineering student and Full-Stack Developer passionate about technology, software development and problem-solving.
 
-I enjoy transforming ideas into practical applications, developing useful digital solutions and continuously improving my technical skills.
+I enjoy transforming ideas into practical applications, solving real-world problems and continuously improving my technical skills.
 
 - 💻 Focused on Full-Stack Development.
 - 🎓 Computer Science Engineering Student.
@@ -58,42 +51,42 @@ I enjoy transforming ideas into practical applications, developing useful digita
 - 🤖 Exploring Artificial Intelligence and Machine Learning.
 - 🌱 Always learning and improving.
 
-## 🛠️ TECH STACK & TOOLS
+## 🛠️ Tech Stack & Tools
 
 **Frontend Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react](https://skillicons.dev/icons?i=html,css,js,react)" alt="HTML CSS JavaScript React" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react" alt="HTML, CSS, JavaScript and React" />
+</p>
 
 **Programming**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" alt="Python" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python" alt="Python" />
+</p>
 
 **Development Tools**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,vite](https://skillicons.dev/icons?i=git,github,vscode,vite)" alt="Git GitHub VS Code Vite" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vite" alt="Git, GitHub, VS Code and Vite" />
+</p>
 
-## ⌨️ TERMINAL COMMANDS
+## ⌨️ Terminal Commands
 
-| Command    | Action                      |
-| :--------- | :-------------------------- |
-| `help`     | Display available commands  |
-| `about`    | Learn more about me         |
-| `skills`   | Explore my technical skills |
-| `projects` | View my projects            |
-| `contact`  | Find my contact information |
-| `github`   | Visit my GitHub profile     |
-| `date`     | Display the current date    |
-| `clear`    | Clear the terminal          |
+| Command | Description |
+|:--|:--|
+| `help` | Display available commands. |
+| `about` | Learn more about me. |
+| `skills` | Explore my technical skills. |
+| `projects` | View my projects. |
+| `contact` | Find my contact information. |
+| `github` | Visit my GitHub profile. |
+| `date` | Display the current date. |
+| `clear` | Clear the terminal. |
 
-## ⚙️ INSTALLATION & SETUP
+## ⚙️ Getting Started
 
-To run DEV TERMINAL locally:
+To run this project locally:
 
 **1. Clone the repository**
 
@@ -101,7 +94,7 @@ To run DEV TERMINAL locally:
 git clone https://github.com/Victorgracia07/dev-terminal.git
 ```
 
-**2. Open the project folder**
+**2. Enter the project directory**
 
 ```bash
 cd dev-terminal
@@ -119,13 +112,13 @@ npm install
 npm run dev
 ```
 
-**5. Build the project**
+**5. Build for production**
 
 ```bash
 npm run build
 ```
 
-## 📁 PROJECT STRUCTURE
+## 📁 Project Structure
 
 ```text
 dev-terminal/
@@ -144,29 +137,26 @@ dev-terminal/
 │   ├── index.css
 │   └── main.jsx
 ├── index.html
-├── package.json
-└── README.md
+└── package.json
 ```
 
-## 🌐 CONNECT WITH ME
+## 🌐 Connect With Me
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Victorgracia07](https://github.com/Victorgracia07)">
-&#x20;   \<img src="[https://img.shields.io/badge/GITHUB-Victorgracia07-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-Victorgracia07-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub Profile" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/Victorgracia07">GitHub</a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/">LinkedIn</a>
+  &nbsp; · &nbsp;
+  <a href="https://dev-terminal-snowy.vercel.app/">Portfolio</a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<b>DESIGNED & DEVELOPED BY VICTOR GRACIA\</b>
-&#x20; \<br/>
-&#x20; \<sub>Building digital solutions, one project at a time. ⚡\</sub>
-\</p>
-
+<p align="center">
+  <b>Designed & Developed by Victor Gracia</b>
+  <br/>
+  <sub>Building digital solutions, one project at a time. ⚡</sub>
+</p>
 
 
 # React + Vite
