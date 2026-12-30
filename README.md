@@ -1,3 +1,30 @@
+# DEV TERMINAL
+
+A modern and interactive developer portfolio built with React and JavaScript.
+
+## Live Demo
+
+🌐 https://dev-terminal-snowy.vercel.app/
+
+## Technologies
+
+- React
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+
+## Features
+
+- Interactive terminal
+- About Me section
+- Technical skills
+- Featured projects
+- Contact information
+- Dark and light mode
+- Responsive design
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
